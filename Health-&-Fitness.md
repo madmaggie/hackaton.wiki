@@ -4,7 +4,7 @@
 
 - App that serves as your personal dance teacher, supplementing the in-class experience
 
-     - choose the dance step you want to learn/improve
+     - choose the dance step you want to learn
 
      - view your animated body model demonstrating how you currently perform the step 
 
