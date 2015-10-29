@@ -1,8 +1,8 @@
 ### Ideas
 
-- Project which enables people to find healthcare services in their local area.
+1.  Project which enables people to find healthcare services in their local area.
 
-- App that serves as your personal dance teacher, supplementing the in-class experience
+2.  App that serves as your personal dance teacher, supplementing the in-class experience
 
      - choose the dance step you want to learn
 
