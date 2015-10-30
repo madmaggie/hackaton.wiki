@@ -16,11 +16,11 @@ You need to be over 18 to enter DevHacks;
 
 You can use any engine or programming languages;
 
-You will have 24 hours to create a solution based on a theme that will be randomly chosen in the day of the event from one of these 3 directions: Health & Fitness, Education and Smart City;
+You will have 24 hours to create a solution based on a **theme that will be randomly chosen in the day of the event from one of these 3 directions: Health & Fitness, Education and Smart City**;
 
-### Bring your own computers and whatever it brings you inspiration and we will provide the rest;
+**Bring your own computers and whatever it brings you inspiration and we will provide the rest;**
 
-The registration will be open between 1st September 2015 and November 8th 2015.
+The registration will be open between 1st September 2015 and **November 8th 2015**.
 
 
 6.2.3
