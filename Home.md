@@ -3,6 +3,10 @@ Welcome to the hackaton wiki!
 
 ### Links
 
+http://blog.mashape.com/how-to-find-app-ideas-for-hackathons/
+
+http://www.edutopia.org/blog/hackathons-as-a-new-pedagogy-brandon-zoras
+
 http://www.hipo.ro/locuri-de-munca/devhacks/sectiune/6
 
 
