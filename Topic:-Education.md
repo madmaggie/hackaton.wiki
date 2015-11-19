@@ -5,3 +5,8 @@
 ### Links
 
 https://www.hackerleague.org/hackathons/virtual-hackathon-reforming-education/hacks
+
+
+Am gasit un HackingEdu care tocmai ce s-a intamplat luna trecuta in state (cred) si astea inteleg ca sunt aplicatiile facute acolo:
+
+http://hackingedu.devpost.com/submissions
